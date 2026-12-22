@@ -69,7 +69,7 @@ for i, s in enumerate(cfg['segs']):
         b = min(nx, a + 0.55); clean = re.sub(r"[^\w']", '', t)
         if PROF.match(clean):
             mutes.append((a - s['t0'] - 0.04, b - s['t0'])); continue
-        caps.append([tpos + a - s['t0'], tpos + b - s['t0'], t, ch])
+        caps.append([tpos + a - s['t0'], tpos + b - s['t0'], t, s.get('capy', ch)])
     af = ['aresample=48000', f"volume={s.get('vol', 1)}"] + [f"volume=enable='between(t,{max(0, a):.2f},{b:.2f})':volume=0" for a, b in mutes]
     if s.get('freeze'):
         run(['ffmpeg', '-y', '-v', 'error', '-ss', str(s['t0']), '-i', SRC(s['clip']), '-frames:v', '1', f'{OUT}/fz{i}.png'])

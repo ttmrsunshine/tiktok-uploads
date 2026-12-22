@@ -37,7 +37,7 @@ go('K5','C',["Bro needs a bigger mouse pad 😭"],[
  S('B5',12.1,18.95,"OH@12.2 LOU@13.0 HE@13.8 NEEDS@13.9 THE@14.1 BEAULO@14.2 MOUSE@14.6 PAD!@15.0 OH@16.6 GOSH@16.9 HE'S@17.3 HITTING@17.4 THAT@17.7 WITH@17.8 THE@17.9 BEAULO@18.0 MOUSE@18.3 PAD!@18.5",zk=[[0,1.35],[1.5,1.0],[4.4,1.3]],eyes=[5.6,6.8,1.7])],
  music='Dixiephonk',music_ss=12,flash=[3.3],sfx=[dict(name='bruh',t=3.3,vol=.5)])
 # 6 1v1
-go('K6','A',["1 VS 1 FOR THE WIN IN","BEAULO'S TOURNAMENT"],[
+go('K6','A',["ONE KILL FOR THE WIN","IN BEAULO'S TOURNAMENT"],[
  S('B6',26.7,30.7,"ONE@27.35 V@27.55 ONE!@27.75 Aiden@28.7 versus@29.1 SENVALE!@29.4",zk=[[0,1.0],[0.7,1.25],[2.2,1.0]]),
  S('B6',31.6,33.6,"",zk=[[0,1.3]],vol=.7),
  S('B6',37.5,42.5,"OH!@40.0 AIDENTAX@40.6 CLOSES@41.4 GAME,@41.9 BABY!@42.3",zk=[[0,1.0],[1.8,1.25],[3.0,1.45]],gp=[1.75],eyes=[3.8,5.0,1.6])],
@@ -65,7 +65,7 @@ go('K10','C',["Losing to the noob of the lobby 😭"],[
  dict(clip='D3',t0=5.95,freeze=0.5,z=1.0,push=.12),
  S('D3',7.7,14.7,"I@11.5 JUST@11.7 GOT@11.8 FRIED@12.0 BY@12.4 THE@12.5 NOOB@12.6 BRO@13.1 OH@13.8 MY@14.1 GOSH@14.3",zk=[[0,1.15],[3.7,1.35],[6.0,1.6]])],
  music='gone_gone_wasted_potential',music_ss=30,flash=[3.3],sfx=[dict(name='vineboom',t=3.3,vol=.5)])
-go('K11','A',["HE SAID 3, 2, 1 AND","NOBODY WAS READY"],[
+go('K11','A',["THE COUNTDOWN WENT","COMPLETELY WRONG"],[
  S('D2',10.0,13.1,"All@10.1 right,@10.2 you@10.3 guys@10.5 READY?@10.7 Yeah,@11.7 I'm@11.9 READY!@12.1 All@12.5 right,@12.6 let's@12.7 GO!@12.8",zk=[[0,1.0]]),
  S('D2',18.6,22.6,"He's@20.7 on@20.9 the@21.0 WINDOW!@21.1 He@21.8 was@21.9 on@22.0 the@22.1 WINDOW!@22.2",zk=[[0,1.2]],gp=[1.0,2.5]),
  S('D2',25.2,31.6,"Jumped@25.5 IN!@25.7 Jumped@25.8 IN!@26.2 NICE!@27.0 NICE!@27.9 LET'S@28.7 GET@29.0 IT,@29.1 BABY!@29.4 COME@30.1 ON!@30.3 COME@31.1 ON!@31.4",zk=[[0,1.0],[2.6,1.25],[4.8,1.5]],gp=[0.8,2.0])],
