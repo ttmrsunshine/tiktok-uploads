@@ -7,16 +7,16 @@ NO=lambda t:dict(clip='B8',t0=t,cx=234,cy=800,gz=2.1)
 go('K1','B',["*NOOR'S* VOICE ACTOR","WARNED THEM NOT TO","*BAN* HIS OPERATOR!"],[
  S('B1',30.85,31.45,"I'm@30.9 playing@31.0 NOOR.@31.2",game=NO(4.0)),
  S('B1',31.45,39.95,"What@31.9 if@32.0 they@32.1 BAN@32.2 it?!@32.4 If@32.7 they@32.9 BAN@33.0 it,@33.3 I@34.0 will@34.1 go@34.4 into@34.6 THEIR@34.9 STREAM@35.3 and@35.8 PERSONALLY@36.1 give@37.1 them@37.5 shit@37.7 my@38.1 FRIENDS!@38.3 Good@39.3 LUCK,@39.45 GENTLEMEN!@39.6",cx=1340,cy=600,gz=1.2),
- S('B8',0.35,4.2,"This@20.1 is@20.2 SAMY@20.3 OSMAN,@20.7 the@21.2 VOICE@21.3 ACTOR@21.5 of@21.8 NOOR@22.0 giving@22.5 good@23.2 LUCK,@23.4 my@23.6 FRIENDS!@23.8",aud=dict(clip='B1',t0=20.05),game=NO(0.75)),
- S('B2',29.15,32.75,"Wait,@29.2 he's@29.7 on@29.9 NOOR!@30.2 He's@30.6 on@30.7 NOOR!@31.0 He's@31.8 on@31.9 NOOR!@32.15",game=NO(2.2))],
+ S('B8',0.35,4.2,"This@20.1 is@20.2 SAMY@20.3 OSMAN,@20.7 the@21.2 VOICE@21.3 ACTOR@21.5 of@21.8 NOOR@22.0 giving@22.5 good@23.2 LUCK,@23.4 my@23.6 FRIENDS!@23.8",aud=dict(clip='B1',t0=20.05),game=NO(2.5)),
+ S('B2',29.15,32.75,"Wait,@29.2 he's@29.7 on@29.9 NOOR!@30.2 He's@30.6 on@30.7 NOOR!@31.0 He's@31.8 on@31.9 NOOR!@32.15",game=NO(2.55))],
  title_end=3.0,music='frank_saint_slowed',music_ss=20,sfx=[X('vineboom',[1,37.78],-2),X('animewow',[3,31.3],-7)],flash=[[2,0.37]])
 go('K7','A',["NOOR'S VOICE ACTOR DID","THE VOICE IN REAL LIFE!"],[
  S('B7',9.35,12.35,"How@9.4 are@9.5 we@9.5 feeling?@9.6 Are@9.9 you@10.0 guys@10.1 READY@10.3 to@10.5 play@10.7 come@11.0 JANUARY@11.3 2ND?@11.9",game=dict(clip='B7',t0=33.4)),
- S('B7',19.05,22.95,"I'm@19.1 READY.@19.3 We@19.9 will@20.0 CRUSH@20.4 the@20.9 ENEMY@21.1 TEAM,@21.4 my@21.8 FRIENDS!@21.9 TOGETHER!@22.3",game=NO(1.2)),
+ S('B7',19.05,22.95,"I'm@19.1 READY.@19.3 We@19.9 will@20.0 CRUSH@20.4 the@20.9 ENEMY@21.1 TEAM,@21.4 my@21.8 FRIENDS!@21.9 TOGETHER!@22.3",game=NO(2.5)),
  S('B7',24.15,26.1,"OH,@24.2 he@24.6 did@24.7 the@24.9 THING!@25.0 He@25.3 did@25.4 the@25.5 THING!@25.6",game=dict(clip='B7',t0=35.0,cx=1060))],
  title_end=2.8,music='wealth_sonwyr',music_ss=15,sfx=[X('vineboom',[1,22.72],-3)],flash=[[2,24.17]])
 go('K2','A',["IMAGINE SIEGE TURNED","YOU INTO AN OPERATOR!"],[
- S('B2',34.05,38.75,"Dude,@34.1 THINK@34.5 about@34.6 it,@34.8 man.@34.9 Imagine@35.5 if@35.9 you@36.0 were@36.2 LITERALLY@36.3 an@37.0 OPERATOR@37.2 based@37.8 off@38.1 of@38.3 YOU!@38.5",game=NO(1.5)),
+ S('B2',34.05,38.75,"Dude,@34.1 THINK@34.5 about@34.6 it,@34.8 man.@34.9 Imagine@35.5 if@35.9 you@36.0 were@36.2 LITERALLY@36.3 an@37.0 OPERATOR@37.2 based@37.8 off@38.1 of@38.3 YOU!@38.5",game=dict(NO(2.5),hold=4.0)),
  S('B2',38.75,47.45,"I@38.8 mean,@39.0 would@39.4 you@39.6 EVER@39.8 hop@40.0 OFF?@40.3 NAH,@40.9 I'd@41.1 be@41.35 MAINING@41.45 it@41.8 EVERY@41.95 ROUND!@42.15 Of@43.0 COURSE!@43.25 He@43.8 could@44.0 be@44.1 the@44.2 WORST@44.3 operator@44.6 in@45.0 the@45.1 game,@45.3 I'm@46.0 ON@46.3 THAT!@46.7")],
  title_end=2.8,music='restless_instruemntal',music_ss=10,sfx=[X('ding',[1,40.55],-8),X('vineboom',[1,46.85],-4)])
 go('K4','C',["Beaulo's PC did NOT survive","his own tournament 💀"],[

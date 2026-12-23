@@ -79,7 +79,7 @@ for i,s in enumerate(cfg['segs']):
     lg=float(np.clip(.75*(-16-L),-8,15)) if words else float(np.clip(.4*(-16-L),-6,5)); lg=s.get('gain',lg)
     af=['aresample=48000',f'volume={lg:.1f}dB','alimiter=limit=0.8:level=false']+[f"volume=enable='between(t,{max(0,x-at):.2f},{y-at:.2f})':volume=0" for x,y in mut]+['afade=t=in:d=0.012',f'afade=t=out:st={max(0,dur-.015):.3f}:d=0.015']
     cg=cfg.get('camgrade'); cgc=','+cg if cg else ''; cgg=','+cg if cg and s.get('full') else ''
-    fc=(f"[0:v]fps=60,trim=duration={dur},setpts=PTS-STARTPTS{cgc}[c];[1:v]fps=60,crop={ev(gw)}:{ev(gh)}:{gx}:{gy},scale={W}:{GH}:flags=lanczos,cas=0.35,trim=duration={dur},setpts=PTS-STARTPTS{cgg}[g];[c][g]vstack,setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1[v];[2:a]{','.join(af)},apad[a]")
+    fc=(f"[0:v]fps=60,trim=duration={dur},setpts=PTS-STARTPTS{cgc}[c];[1:v]fps=60,crop={ev(gw)}:{ev(gh)}:{gx}:{gy},scale={W}:{GH}:flags=lanczos,cas=0.35,trim=duration={min(dur,g.get('hold',dur))},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1.5,trim=duration={dur},setpts=PTS-STARTPTS{cgg}[g];[c][g]vstack,setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1[v];[2:a]{','.join(af)},apad[a]")
     run(['ffmpeg','-y','-v','error','-i',panel,'-ss',f'{gt:.3f}','-t',f'{dur+.05:.3f}','-i',SRC(gc),'-ss',f'{at:.3f}','-t',f'{dur:.3f}','-i',SRC(ac),'-filter_complex',fc,'-map','[v]','-map','[a]']+ENC+['-t',f'{dur:.4f}',out])
     segs.append(out); starts.append((tpos,at,dur)); tpos+=dur
 TOT=tpos; open(f'{OUT}/l.txt','w').write(''.join(f"file '{x}'\n" for x in segs))
