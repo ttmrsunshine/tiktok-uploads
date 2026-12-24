@@ -360,3 +360,5 @@ Offen beim User: TikTok-Test 2/Tag, offizieller DOOM-Trailer als Datei (YouTube 
 - Werkzeuge /home/claude/tw: neu.py (neue Streams, gesehen.json, kanaele.txt), voll.py ID (Ton -> Lautstaerke + Lachen/Schreien (CED) + Schnelltranskript, ~15x Echtzeit, danach genaue Transkripte der besten 45 Stellen + Themen-Treffer -> r_ID.md; unterbrechbar, Zwischenstand s_ID.json). 
 - Regel 13.12. beachtet: Di 17 Uhr bis Mi 16 Uhr kein Post -> P5 YT main 34140 jetzt Mo 28.12. 20:05 (Upload Mo 09:04), P15 YT main 34141 jetzt Di 29.12. 14:35 (Upload Di 09:03).
 - S1 (Doc war AFK) verworfen: nur Bannphase im Bild, zu schwach.
+- 20:21 voll.py getestet: Beaulo 2967211254 (6,9 h) in 29 min fertig, 52 Stellen, NICHTS Passendes (Jynxzi-Watchparty + GTA) -> 0 Clips. Noch offen fuer Fr 10:15: Beaulo 2966389650 (Solo Champ 23.12.), 2964220034, Beaulo-Stream von heute 2967848210 (seit 19:23 live), Ricci 2967247289 (Watchparty) + 2965341976 (Top Champ Ranked danach). P13 TT main live 20:05.
+- REGEL: Bessere neue Clips ERSETZEN die schwaechsten Turnier-Clips in der Queue (zuerst P15, P8, Q3, O3, P6), nicht zusaetzlich stapeln. Nach voll.py immer c_ID.mp4 loeschen (Platz!).

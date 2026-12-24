@@ -55,6 +55,7 @@ def genau(t,a=-16,d=30):
     x=pcm(max(0,t+a),d); 
     if len(x)<16000: return ''
     s=pk.rec.create_stream(); s.accept_waveform(16000,x*min(8,.1/(np.sqrt((x**2).mean())+1e-6))); pk.rec.decode_stream(s); return s.result.text.strip()
+# Ton danach loeschen: rm c_VOD.mp4
 items=[(w[0]+5,'Lachen %.0f Schrei %.0f +%.0fdB'%(w[1]*100,w[2]*100,w[3]),w[4]) for w in top]+[(h,'THEMA',9) for h in sorted(hit)[:60] if all(abs(h-w[0]-5)>20 for w in top)]
 for t,m,_ in sorted(items):
     x=genau(t); b=' '.join(sorted({r.group(0).lower() for art,rx in TH for r in rx.finditer(x)})); o.write(f"{t:.0f} [{m}]{' {'+b+'}' if b else ''} {x}\n"); o.flush()
