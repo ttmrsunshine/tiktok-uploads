@@ -325,3 +325,23 @@ Offen beim User: TikTok-Test 2/Tag, offizieller DOOM-Trailer als Datei (YouTube 
 - 16:16 Q4 + Q5 mit klareren Stimmen getauscht (mix9.py kann jetzt vvol = Stimme lauter pro Abschnitt): Q4 YT 484352696 (uuid gleich), S&C media 34682; Q5 YT 484352770, S&C media 34683. LEHRE: leise Zweitstimmen (Discord) pruefen, sonst geht die Pointe unter.
 - E2 TT main S&C 33982. P9 YT main live K35LG1dXnX8.
 - Speicher: Twitch-Clips (tw/c) und nicht mehr benutzte VOD-Schnitte geloescht (jederzeit neu ladbar).
+- 16:40 QUALITAETSRUNDE 2: alle Untertitel gegen 2 Spracherkennungen (Parakeet + Whisper turbo, /home/claude/asr/wt.py) und akustische Bewertung (/home/claude/asr/score.py) geprueft -> w28/zweit.py; Verdeckung durch Musik -> w28/maske.py; leise Saetze -> w28/leise.py; mix9 cfg "lev":9 = leise Saetze automatisch angleichen.
+  Falsch waren: P13 "TACHANKA TIME" -> DUB, P11 "They didn't GIVE" -> Can they GIVE, P5 "He's HOT" -> I think he's HOT, P8 "COME ON" -> Let's NOT, let's NOT, P7 COFFEE'S, P14 I would, Q1 MENTALLY -> MENTAL's CHALKED + I MISSED it.
+  Getauscht 16:38: P13 YT 484384171 / S&C 33712 media 34701; P12 S&C 33729+33730 media 34702; P4 YT 484384241 / 31263 media 34703; K7 YT 484384291 / 31244 media 34704; O3 YT 484384338.
+- 16:50 REGEL WIEDER EINGEHALTEN (Nutzer 12.12.: "clipping means showing exactly what the streamer has on his own screen, never swapping in other gameplay underneath"): In P1, P4-P7, P11-P15, Q3, Q4, Q6 lief unten teils ein ANDERER Moment aus demselben Stream (Q3/Q6 sogar kurz Trailer). -> alle auf das ECHTE gleichzeitige Bild umgestellt (Ausschnitte TAFEL/BAN/BANO in gen28.py). Ausnahme P12: MVP-Szene 14 s spaeter, weil er genau darueber redet; Q1/Q3/Q5 wenige Sekunden versetzt (gleiche Runde/gleicher Chat). NIE WIEDER fremdes Bild unterlegen, auch nicht aus demselben Stream.
+  P1 neu: 8 s, startet direkt mit "If somebody showed me a screenshot"; P13 neu: startet mit "LET ME have the MVP!" + DOOM-Karte.
+  P8 getauscht: YT 484407544, TT 31275 media 34711.
+- 17:06 P1 (8 s, neu geschnitten) YT 484422891 / TT main 33656 media 34723. P13 (neu) YT 484423839 / TT main 33712 media 34724. P10 TT orig1 17:05 live.
+- E3 in Arbeit (/home/claude/clips/e3: sr3.py, e3.py, fin3.py): "FOR 10 YEARS WE CALLED HIM LORD / EVERYONE THOUGHT IT WAS A JOKE / UBISOFT DIDN'T" -> DOOM Slayer auf den Drop (n_finallevel 24.60 s) -> RIP AND TEAR -> ALL HAIL LORD TACHANKA. Lord-Tachanka-Meme seit 2016 (KnowYourMeme) geprueft.
+- 17:34 echtes Bild getauscht: P5 media 34734 (33708 TT, 33707 YT), P6 34735 (33738, 33739), P14 34736 (33740, 33741), P15 34737 (33742, 33743), P11 34738 (33704) + YT 484462303.
+- 17:42 E3 "Lord Tachanka 10 Jahre" (10,57 s, /home/claude/clips/e3) geplant Fr 19:05: YT main Metricool 484475027 / uuid 5816571605341391649, TT main S&C (media 34757). P7 (Unc, echtes Bild) dafuer verschoben auf Sa 18:05: YT 484475082, TT 33709 media 34758. Q1 korrigiert: YT 484475185, TT 33969 media 34759.
+- 17:51 Q4 (12,4 s, endet auf "HI, AIDEN TAX!") YT 484486865 / TT 33971 media 34760; P4 YT 484486914 / TT 31263 media 34761.
+- Suche nach neuen Clips: Ricci VOD 2964616214 "SOLO Q TOP CHAMP RANKED" (6 h), Lautstaerke-Spitzen -> /home/claude/tw/hot_2964616214.txt
+- 17:59 Q3 YT 484497615 / TT 33973 media 34768. Neue Kandidaten (Ricci VOD 2964616214): R1 yellow ping 1205-1272, R2 make a wish 3058-3125, R3 Motor-Waffe 16692-16765, R4 Klo 17452-17522 (tw/v/R1-R4).
+- 18:06 P12 neu (9,8 s: PEEP IT -> it really does -> Hase) 33729 + 33730 media 34770. P1 18:05 TikTok live, YT main wird veroeffentlicht.
+- 18:12 Q6 (5 statt 6 Dinge, echtes Bild) YT 484514249 / TT 33970 media 34773. ALLE Clips jetzt mit gleichzeitigem Bild.
+- 18:23 V1 'Runde startet, du bist auf dem Klo' (Ricci VOD 2964616214 @17484 s) Sa 14:05: YT main 484529850 / uuid 3741075306628861169, TT main S&C media 34775. P1 YT main live ebHphEVncyM.
+- 18:24 Analyse-Doc (artifact MAzXJS8awcmuh2KGd5enu3) erst aktualisieren, wenn echte YouTube-Zahlen da sind (22:40/Fr 07:30). Auffaellig: neu geschnittener P1 (DOOM ab Bild 1, 8 s) hatte auf TikTok main nach 15 min 194 Views + 9 Likes (andere Posts heute 71-152 nach Stunden).
+- 18:51 W1 "When bro asks if Siege is worth coming back to" (Beaulo VOD 2966931651 @9284 s, D1 29.35-38.0; Vital-Signal-Menue -> Tachanka -> DOOM Slayer auf "Hop on, bro"; Klavier -> Metal-Drop, Track w_pianodoom via pianodrop.py) Fr 25.12. 12:05: YT main 484571578 / uuid 5298823169398230445, TT main S&C 34088 (media 34808). V1 TT main = S&C 34055.
+- 18:51 K7 verschoben Fr 12:05 -> Mo 28.12. 12:05: YT main 484571499 / uuid -4762512095832881354, TT main 31244.
+- send28/ aufgefrischt (20 neu geschnittene Dateien + 27 E3, 28 V1, 29 W1).

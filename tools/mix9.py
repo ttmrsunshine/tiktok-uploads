@@ -2,7 +2,7 @@
 """Nur den Ton eines fertigen r9-Clips neu mischen (Bild bleibt unangetastet): python3 mix9.py cfg.json [ausgabe.mp4]
 Zusaetzliche cfg-Schluessel: music_under (dB unter Stimme, Standard 6), duck (dB leiser solange geredet wird, Standard 3.5),
 mdrop [track_sek, zeitpunkt] = diese Stelle des Tracks genau auf den Zeitpunkt legen, mcut [[zeitpunkt, dauer]] = Musikstopp,
-mlow [[von, bis]] = Musik dumpf (Filter), mvol [[von, bis, dB]] = Musik, vvol [[von, bis, dB]] = Stimme"""
+mlow [[von, bis]] = Musik dumpf (Filter), mvol [[von, bis, dB]] = Musik, vvol [[von, bis, dB]] = Stimme, lev = leise Saetze automatisch angleichen (max. dB, z. B. 9)"""
 import json,sys,subprocess,re,os,numpy as np
 from pedalboard import Pedalboard,Limiter,LowpassFilter
 cfg=json.load(open(sys.argv[1])); ROOT=cfg['root']; N=cfg['name']; SR=48000
@@ -30,6 +30,24 @@ for s in cfg['segs']:
     V.append(x); starts.append((tp,at,dur)); tp+=dur
 V=np.concatenate(V); T_=len(V); t_=np.arange(T_)/SR
 def T(v): return v if not isinstance(v,list) else starts[v[0]][0]+v[1]-starts[v[0]][1]
+if cfg.get('lev',0):   # leise Saetze angleichen: jede Untertitel-Phrase hoechstens 5 dB leiser als die lauteste, max. +lev dB
+    P_=[]
+    for (tp0,at,dur),s_ in zip(starts,cfg['segs']):
+        W=[float(x.rsplit('@',1)[1])-at+tp0 for x in s_.get('w','').split() if '@' in x] if not s_.get('aud') else []
+        W=[w for w in W if tp0-.05<=w<tp0+dur]; g=[]
+        for w in W:
+            if g and w-g[-1][1]<.45: g[-1][1]=w
+            else: g.append([w,w])
+        for i,(a_,b_) in enumerate(g):
+            e_=min(b_+.42,g[i+1][0]-.03 if i+1<len(g) else tp0+dur,tp0+dur); a_=max(tp0,a_-.06); y=V[int(a_*SR):int(e_*SR)]; y=y[np.abs(y).max(1)>0] if len(y) else y
+            if len(y)>.08*SR: P_.append([a_,e_,20*np.log10(np.sqrt((y**2).mean())+1e-9)])
+    if P_:
+        ref=max(p[2] for p in P_ if p[1]-p[0]>.5) if any(p[1]-p[0]>.5 for p in P_) else max(p[2] for p in P_)
+        g=np.zeros(T_)
+        for a_,e_,l_ in P_:
+            v=min(cfg['lev'],ref-5-l_)
+            if v>.8 and l_>ref-21: g[int(a_*SR):int(e_*SR)]=v; print(f'   lauter {a_:.1f}-{e_:.1f}s +{v:.1f} dB')
+        k=int(.05*SR); V*=db(np.convolve(g,np.ones(k)/k,'same'))[:,None]; V=limit(V,.8,50)
 for a,b,v in cfg.get('vvol',[]): g=np.zeros(T_); g[(t_>=T(a))&(t_<T(b))]=v; k=int(.03*SR); V*=db(np.convolve(g,np.ones(k)/k,'same'))[:,None]
 if cfg.get('vvol'): V=limit(V,.8,50)
 V*=db(-16-lufs(V)[0]); mix=V.copy()
@@ -55,6 +73,9 @@ if cfg.get('music'):
         a=T(a); g=np.ones(T_); g[(t_>=a)&(t_<a+d)]=0; k=int(.02*SR); G*=np.convolve(np.pad(g,(k,k),mode='edge'),np.ones(k)/k,'same')[k:-k]
     for a,b,v in cfg.get('mvol',[]): g=np.zeros(T_); g[(t_>=T(a))&(t_<T(b))]=v; k=int(.08*SR); G*=db(np.convolve(g,np.ones(k)/k,'same'))
     f=int(.06*SR); m[:f]*=np.linspace(0,1,f)[:,None]; m*=G[:,None]; mix+=m
+    if os.environ.get('MIXDBG'):
+        q,z=map(float,os.environ['MIXDBG'].split(',')); L_=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-6)
+        for u in np.arange(q,z,.2): i,j=int(u*SR),int((u+.2)*SR); print(f'  {u:5.1f}s Stimme {L_(V[i:j]):6.1f}  Musik {L_(m[i:j]):6.1f}  Effekte {L_(mix[i:j]-m[i:j]-V[i:j]):6.1f}')
 f=int(.04*SR); mix[-f:]*=np.linspace(1,0,f)[:,None]
 g=0.
 for _ in range(4):
