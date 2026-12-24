@@ -47,7 +47,7 @@ go('P8','A',["WHEN YOU NEGOTIATE YOUR","CONTRACT LIVE ON STREAM"],[
  S('T9',23.5,25.75,"I@23.6 mean,@23.76 I'm@24.4 in@24.64 TALKS@24.8 with@25.02 your@25.2 AGENT.@25.36"),
  S('T9',26.0,29.35,"COME@26.08 ON!@26.16 Let's@27.2 not@27.36 make@27.9 this@28.08 happen@28.24 ON@28.48 STREAM@28.64 right@28.96 now!@29.04"),
  S('T9',33.75,36.1,"Shoot@33.84 me@34.14 the@34.24 TEXT,@34.4 I'll@35.12 fly@35.55 IN!@35.9")],
- title_end=2.6,music='n_mutant',music_ss=28.3,mcut=[[[1,25.6],.42]],sfx=[X('kaching',[1,25.65],-6)],flash=[[2,26.02]])
+ title_end=2.6,music='n_mutant',music_under=4.5,music_ss=28.3,mcut=[[[1,25.6],.42]],sfx=[X('kaching',[1,25.65],-6)],flash=[[2,26.02]])
 go('P6','B',["WHEN ONLY THE *NOOB*","STILL *BELIEVES*"],[
  S('T6',43.6,46.1,"I@43.68 feel@43.84 like@43.98 we@44.14 need@44.24 more@44.38 POSITIVITY@44.56 in@45.15 here,@45.26 I'm@45.42 not@45.58 gonna@45.72 LIE!@45.9",game=dict(clip='G1',t0=24.0)),
  S('T6',46.3,49.75,"Like,@46.36 we@46.5 LOSE@46.62 a@46.84 ROUND@46.92 and@47.18 no@47.28 one's@47.42 saying@47.58 shit!@47.84 We@48.3 can@48.4 DO@48.48 this,@48.62 BRO!@48.8 We@49.12 can@49.2 DO@49.34 this!@49.44",game=dict(clip='G1',t0=26.5)),
@@ -97,7 +97,7 @@ go('P14','B',["WHEN YOU ASK *RICCI*","FOR *COACHING* ADVICE"],[
  S('T11',27.3,28.85,"I@27.36 would@27.52 start@27.68 YELLING@27.9 at@28.24 PHANTOM!@28.4",game=g('G1',6.7)),
  S('T11',30.95,35.55,"I'd@31.04 have@31.36 to@31.44 get@31.52 on@31.68 PHANTOM'S@31.84 ass@32.4 and@32.56 start@32.72 SCREAMING@32.88 at@33.28 him,@33.36 like:@33.6 YO,@33.92 PHANTOM,@34.08 you@34.48 need@34.56 to@34.7 WAKE@34.78 UP!@35.12",game=g('G1',8.2)),
  S('T11',37.6,41.35,"Just@37.68 hope@37.92 LOU@38.56 doesn't@38.88 give@39.04 the@39.2 FIRST@39.28 PICKS@39.44 like@39.76 COSTCO@39.92 FREE@40.4 SAMPLES!@40.72",game=g('T5',7.0))],
- title_end=2.4,music='n_hybrids',mdrop=[24.06,[2,33.9]],mlow=[[0,[2,33.85]]],sfx=[X('vineboom',[3,41.15],-4)],flash=[[1,27.32]])
+ title_end=2.4,music='n_hybrids',mdrop=[24.06,[2,33.9]],mlow=[[8.15,[2,33.85]]],sfx=[X('vineboom',[3,41.15],-4)],flash=[[1,27.32]])
 go('P15','A',["WHEN THE PRO EATS TWO","BREAKFASTS BEFORE THE GAME"],[
  S('T10',38.0,41.85,"AIDENTAX@38.08 just@38.64 TOLD@38.8 me@38.96 he@39.04 had@39.2 a@39.28 BIG,@39.44 BIG,@39.84 BIG,@40.16 BIG@40.56 BREAKFAST!@40.9 And@41.44 a@41.52",game=g('T9',13.5)),
  S('T10',41.85,45.05,"BIG@41.9 BIG@42.88 BRUNCH@43.12 as@43.6 WELL,@43.7 so@43.92 he's@44.08 READY@44.32 to@44.56 GO!@44.66",game=g('T9',22.0)),

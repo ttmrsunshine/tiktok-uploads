@@ -2,7 +2,7 @@
 """Nur den Ton eines fertigen r9-Clips neu mischen (Bild bleibt unangetastet): python3 mix9.py cfg.json [ausgabe.mp4]
 Zusaetzliche cfg-Schluessel: music_under (dB unter Stimme, Standard 6), duck (dB leiser solange geredet wird, Standard 3.5),
 mdrop [track_sek, zeitpunkt] = diese Stelle des Tracks genau auf den Zeitpunkt legen, mcut [[zeitpunkt, dauer]] = Musikstopp,
-mlow [[von, bis]] = Musik dumpf (Filter), mvol [[von, bis, dB]]"""
+mlow [[von, bis]] = Musik dumpf (Filter), mvol [[von, bis, dB]] = Musik, vvol [[von, bis, dB]] = Stimme"""
 import json,sys,subprocess,re,os,numpy as np
 from pedalboard import Pedalboard,Limiter,LowpassFilter
 cfg=json.load(open(sys.argv[1])); ROOT=cfg['root']; N=cfg['name']; SR=48000
@@ -30,6 +30,8 @@ for s in cfg['segs']:
     V.append(x); starts.append((tp,at,dur)); tp+=dur
 V=np.concatenate(V); T_=len(V); t_=np.arange(T_)/SR
 def T(v): return v if not isinstance(v,list) else starts[v[0]][0]+v[1]-starts[v[0]][1]
+for a,b,v in cfg.get('vvol',[]): g=np.zeros(T_); g[(t_>=T(a))&(t_<T(b))]=v; k=int(.03*SR); V*=db(np.convolve(g,np.ones(k)/k,'same'))[:,None]
+if cfg.get('vvol'): V=limit(V,.8,50)
 V*=db(-16-lufs(V)[0]); mix=V.copy()
 for x in ([] if cfg.get('noswish') else [dict(n='swish',at=0.0,db=-9)])+cfg.get('sfx',[]):
     y=pcm(['-i',f"/home/claude/r5/sfx/{x['n']}.wav"])*db(x.get('db',-3))
