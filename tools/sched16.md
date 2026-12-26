@@ -1,3 +1,4 @@
+# Seit 26.12.2026 gilt zuerst /home/claude/STAND.md. Das hier ist nur noch das Protokoll.
 S1 TT orig1 Mi 18:00 6b22a8ff77e8adeab1b609ed
 S1 YT orig1 Mi 18:30 Buffer 6b22a946e832d417b82be47e
 R3 TT main Mi 19:00 6b22abf860070559a15a75e4 | YT MrS Metricool Mi 19:30 471330017
