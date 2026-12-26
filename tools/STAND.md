@@ -27,3 +27,13 @@ S&C: ~6 YT-Uploads um 09:00 (privat+publish_at), TikTok jederzeit. vidIQ: 3 YT/T
 - Buffer: API-Monatslimit leer bis ca. Mo 28.12. 16:00; danach list_channels nur 1x pruefen, sparsam abfragen.
 - Empfehlung an Nutzer: Buffer = 3 YouTube-Kanaele; drittes Tool Zernio (2 Accounts frei, YT orig1 + YT neu), Connector https://mcp.zernio.com/mcp. TikTok alles ueber S&C. Neue Accounts = nur Beaulo (Vorschlag, noch nicht bestaetigt).
 - GESTOPPT ueber Windsor (privat, Platzhalter-Zeit 31.01.2027, vorher neu setzen oder loeschen!): P10 VUT3cEzXC2o, Y1 FtqjJCm3iks, X2 p5S6GBE8UKc (main); P14 oL-XotXNHCs, P15 94Gzwdt_0Ug (orig1). Schon online: V1, Q5, P6.
+## PLAN WOCHE AB MI 30.12. (Analyse Sa 26.12. 16:40, 89 eigene Shorts seit 28.11., Windsor)
+- TOOLS OK: Zernio YT neu 6b2fdb6268b119b9ad6c429d, YT orig1 6b2fdb73cfad6f87924e797d (posts_create_post via call_tool: platformSpecificData title/visibility/madeForKids/categoryId, scheduled_for ISO; max 50 Posts/Tag/Account; NIE 3. Account verbinden = kostet). Buffer: YT main 6b2fda7f01be4a856c097bd1, YT orig1 6b2fda8d01be4a856c097ca5, YT neu 6b2fda9b01be4a856c097d5a (alte Buffer-IDs ungueltig, Limit wieder frei).
+- BEFUND 1: Alle 6 Clips >=10K hatten >100 % Wiedergabe (106-149 %). >100 % -> Median ~4K, darunter ~1,8K. ZIEL: Loop/zweites Anschauen. Bleiber-Quote (engaged/views) sagt NICHTS voraus (Spearman -0,19) -> frueheren Satz "Start ist groesster Hebel" korrigieren.
+- BEFUND 2: >17 s Median 1,9-2,3K, 9-13 s 3,8K. 6 von 89 >=10K. ~92 % der Views aus dem Shorts-Feed.
+- BEFUND 3: eigenes DOOM-Meme (07.12.) 13,7K mit 64 Shares und 26 Likes/1000; fast alle Clips 0-2 Shares.
+- BEFUND 4: YouTube 1.10.2026: Empfehlungen bevorzugen Originales, weniger Reichweite fuer Kanaele, die v. a. fremde Clips ohne eigenen Beitrag hochladen; Untertitel/Zuschnitt/immer gleiche Vorlage reichen laut Berichten nicht, Erlaubnis hilft nicht. TikTok: Fremdes ohne kreative Aenderung nicht im For-You-Feed. -> koennte TikTok-Schwaeche erklaeren (Vermutung).
+- FOLGE: jeder Clip braucht eigene Aussage/Story (Einordnung im Text, Vorher/Nachher, Zaehler, eigene Pointe), nicht nur Untertitel. NIE denselben Clip auf mehreren Kanaelen. Vorlage variieren.
+- MENGE: main 3-4/Tag (vidIQ 3 + Buffer 1), orig1 3/Tag (Zernio), neu 1-2/Tag nur eigene Clips (Zernio). TikTok je Kanal dieselben ueber S&C.
+- RECHNUNG: Schnitt 4,3K/Clip -> 1 Mio/Woche braucht mehrere 100K-Hits, noch nie erreicht. Etappen: 300K -> 500K.
+- FRAGE an Nutzer offen: 1 eigenes Meme/Erklaerclip pro Tag als Test ok? (er hatte Memes am 12./16.12. gestoppt)
