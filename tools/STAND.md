@@ -3,6 +3,8 @@
 - Programmwoche VOLL: bis Mi 30.12. 16:00 NICHTS posten. Nur suchen, schneiden, Vorrat bauen. Gilt auch fuer die Aufgaben So/Mo/Di 10:15 und Mo 07:30 (deren alter Text sagt noch "einplanen").
 - Nutzer sortiert gerade Accounts und Tools neu, neue TikTok/YouTube-Accounts kommen dazu. VOR dem naechsten Posten: S&C get_accounts, Buffer list_channels, vidIQ social_account_list, Metricool getBrandSettings neu abfragen. ALLE alten Kanal-IDs gelten als ungeprueft.
 - Offen vom Nutzer: Rollen der neuen Accounts, Bedeutung "mainstream content", Wochenthemen Mi 16:00.
+## Vorrat NEU So 27.12.: A1 (main, Beaulo) "When chat pays you for an ace you never got" 14 s, DOOM-Skin, eigene Geschichte Angebot->Tod->Siegerpose->Refund. URL Muster 2026-12-24_A1r9.mp4. NICHT gepostet.
+- S&C geprueft So 27.12.: 0 geplante Posts. Offene alte Streams: Beaulo 2964220034, Ricci 2967247289.
 ## Vorrat (fertig, nicht gepostet, Ordner clips/w28/out bzw. w27/out)
 - Stark: Z1 Teamkill Matchpoint, Y1 Ricci hasst Tachanka/DOOM-Skin (liegt auf YT main privat, evtl. noch mit Uhrzeit), P10 BFG (orig1 24K; auf main ggf. Sa 22:05 live gegangen -> pruefen).
 - Turnier 19.12. (nur wenn Thema weiter gilt): O3, O4, K7, P4, P5, P7, Q6. Raus: P8, P12, P14, P15, Q1, Q3.
@@ -24,7 +26,7 @@ S&C: ~6 YT-Uploads um 09:00 (privat+publish_at), TikTok jederzeit. vidIQ: 3 YT/T
 - S&C (alle): TT main 945, TT orig1 523, TT NEU sunshine_r6s 1193 (kann oeffentlich posten) | YT main 522, YT orig1 555, YT NEU ytsunshine_r6s 1194 | Instagram 1195.
 - vidIQ: nur YT main, 3 Uploads/Tag. Metricool: NICHT mehr benutzen (Nutzer).
 - WINDSOR kann auf YouTube hochladen/aendern: Konto 135406 = YT MAIN (UCyynk...), 135407 = YT ORIG1 (UCw8z160...). upload_video (oeffentliche URL, max 100 MB, publish_at) + update_video_details. Plan = Trial, Ende unbekannt. Noch kein Upload getestet.
-- Buffer: API-Monatslimit leer bis ca. Mo 28.12. 16:00; danach list_channels nur 1x pruefen, sparsam abfragen.
+- Buffer: geht wieder (Sa 26.12. geprueft), sparsam abfragen.
 - Empfehlung an Nutzer: Buffer = 3 YouTube-Kanaele; drittes Tool Zernio (2 Accounts frei, YT orig1 + YT neu), Connector https://mcp.zernio.com/mcp. TikTok alles ueber S&C. Neue Accounts = nur Beaulo (Vorschlag, noch nicht bestaetigt).
 - GESTOPPT ueber Windsor (privat, Platzhalter-Zeit 31.01.2027, vorher neu setzen oder loeschen!): P10 VUT3cEzXC2o, Y1 FtqjJCm3iks, X2 p5S6GBE8UKc (main); P14 oL-XotXNHCs, P15 94Gzwdt_0Ug (orig1). Schon online: V1, Q5, P6.
 ## PLAN WOCHE AB MI 30.12. (Analyse Sa 26.12. 16:40, 89 eigene Shorts seit 28.11., Windsor)
