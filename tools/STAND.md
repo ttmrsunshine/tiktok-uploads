@@ -46,3 +46,7 @@ S&C: ~6 YT-Uploads um 09:00 (privat+publish_at), TikTok jederzeit. vidIQ: 3 YT/T
 - "A/B lauteste Reaktion zuerst" gestrichen: Start erklaert nichts. Neuer Test ab Mi: 1 Clip/Tag mit Moment aus der Kategorie Trick/Tech, 1 Alltag; Vergleich nach 48 h.
 - Offene Streams nach Prioritaet: Spoit 2962148717 (Krillion + Loadouts), Spoit 2963330032, Beaulo 2964220034, Ricci 2967247289.
 - Vorrat nach Punkten: A1 8, V-Typ; Y1 6 (Streamer-Wissen), Z1 8 (Teamkill = Alltag), P10 schon auf orig1 (nicht nochmal posten!). Turnier O3 O4 K7 P4 P5 P7 Q6: alle <7 -> raus.
+
+## PLAN AB MI (Vorschlag im Report, wartet auf Freigabe des Nutzers fuer Memes + Quiz)
+main 3/Tag (1-2 Gameplay-Memes + Clips), orig1 2-3 beste Clips (Streamer egal), YT/TT neu je 1 eigene Idee, TikTok + Quiz alle 2 Tage. Ohne Freigabe: nur Clips nach REGELWERK. Tests: Mi-Fr Meme vs Clip; ab Sa weniger Schnitte/leisere Pausen.
+Offene Fragen: Herkunft der alten Meme-Szenen, 10-15 neue Szenen, Themen/Payout/"mainstream", neue Accounts, 3-5 beste Discord-Videos.

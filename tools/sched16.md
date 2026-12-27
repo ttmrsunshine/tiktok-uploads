@@ -379,3 +379,5 @@ Offen beim User: TikTok-Test 2/Tag, offizieller DOOM-Trailer als Datei (YouTube 
 - VORRAT fuer Mi 30.12. ab 16:00 (nur wenn zu neuen Themen passend): Y1, Z1, P10, dazu Turnier/DOOM-Clips. Aufgaben So-Mi: Streams weiter pruefen + clippen, aber NICHTS vor Mi 16:00 posten; Mo 07:30 Lacy nur schneiden, nicht posten.
 
 - So 27.12. 10:15 Routine: Kette bis So 3.1. steht (trig_01BkfEFTZuhUpRfzA39cxJA5). Kein neuer Stream. S&C 0 geplant. VOD 2966389650 durch -> A1 (gen35.py), Vorrat. S&C 23.-27.12.: YT main 17,3K/9 Posts, orig1 56,2K/11, TT 6,8K/17 + 5,8K/6 (nur S&C-Posts).
+
+- So 27.12. 19:20-20:00 TIEFENANALYSE (Nutzerauftrag): Report artifact KL2ng893d7JPSysRUAHfP4, REGELWERK.md, themen.txt um Alltag/Trick erweitert, an27/auswert.py. Fund: 142 alte Gameplay-Memes auf main = 4,87 Mio Views.
