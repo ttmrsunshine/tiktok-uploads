@@ -1,5 +1,9 @@
 # REGELWERK R6-CLIPS (aus der Tiefenanalyse So 27.12.2026; Daten: 115 YouTube-Shorts, 137 TikToks, 41 Zuschauerkurven, 47 Referenzen, 150 Markt-Shorts, 40 TikTok-Ausreisser)
 Rohdaten + Skripte: /home/claude/an27 (yl.pkl, tt.pkl, ret.pkl, own.pkl; NICHT ins oeffentliche Repo). Report fuer den Nutzer: artifact KL2ng893d7JPSysRUAHfP4.
+## >>> GROESSTER FUND <<<
+YT main 5.8.-25.11.2026: 142 Gameplay-Memes OHNE Facecam (Spieltext/TikTok-Schrift, Trend-Sound, absurde Szene) = 4,87 Mio Views, Median 10,3K, 71x >=10K, 9x >=100K (Maverick "All in a day's work" 770K, "Third time method" 287K, "Mannequin challenge" 286K, "Ela method" 280K, "lunch break" 252K). September-Median 33K.
+Seit 26.11. (Claude): 76 Videos, 307K, Median 2,3K. Clips auf main Median 2,0K. Abstieg begann schon im Oktober/November (Woche ab 18.11. Median 3,9K), Ursache nicht bewiesen (YouTube-Regel 1.10. gegen Re-Uploads, Saisonverlauf, anderes Material).
+"Method"-Videos: 5 Stueck, Median 107K. -> Fuer main braucht es wieder eigene Gameplay-Memes. Material fehlt: Nutzer fragen, woher die alten Szenen kamen. Bis zur Antwort nicht eigenmaechtig umstellen (Nutzer 12./16.12.: nur Clips).
 ## KERN
 Der MOMENT entscheidet, nicht der Schnitt. Innerhalb unserer r9-Clips hat KEIN Schnitt-Merkmal (Laenge 7-21 s, Schnitte, Bewegung, Wortdichte, Endpause) Zusammenhang mit Views (|rho| <= 0,15; n=31). -> Zeit in die SUCHE stecken, Stil einfrieren.
 ## AUSWAHL: Punkte je Moment (0/1/2). Schneiden ab 7 von 10. Unter 7 = weglassen, auch wenn der Tag dann leer bleibt.
