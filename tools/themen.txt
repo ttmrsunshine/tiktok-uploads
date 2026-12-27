@@ -2,3 +2,6 @@
 A doom|slayer|chanka|bunny|bfg|rip and tear|demon|elite skin|collab
 A tournament|10k|ten thousand|lacy
 B vital signal|new season|flex|solo duo|solo/duo|e-?heal|stim|\bdoc\b|mbz|thunderbird|acs|tcsg|\bbank\b|yacht|favela|tower|battle pass|winter|drops|flores|noor
+# DAUERHAFT (jede Woche behalten, aus REGELWERK.md): Alltag + Tricks
+B new tech|what type of tech|never seen (that|this)|did you know|how did you (do|get)|new angle|one[- ]way|glitch spot|since when|is that a thing
+B first time|never played|teach(ing)? (you|him|bro)|my (mom|dad|girl|wife|friend|buddy)|bathroom|toilet|mouse ?pad|headset|controller|keyboard|dinner|pizza|asleep|krillion

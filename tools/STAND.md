@@ -1,3 +1,4 @@
+# >>> ZUERST auch /home/claude/REGELWERK.md lesen (Auswahl per Punkte, seit 27.12.) <<<
 # STAND R6-CLIPS (zuerst lesen, gilt vor sched16.md) - Sa 26.12.2026, 15:50
 ## Jetzt
 - Programmwoche VOLL: bis Mi 30.12. 16:00 NICHTS posten. Nur suchen, schneiden, Vorrat bauen. Gilt auch fuer die Aufgaben So/Mo/Di 10:15 und Mo 07:30 (deren alter Text sagt noch "einplanen").
@@ -39,3 +40,9 @@ S&C: ~6 YT-Uploads um 09:00 (privat+publish_at), TikTok jederzeit. vidIQ: 3 YT/T
 - MENGE: main 3-4/Tag (vidIQ 3 + Buffer 1), orig1 3/Tag (Zernio), neu 1-2/Tag nur eigene Clips (Zernio). TikTok je Kanal dieselben ueber S&C.
 - RECHNUNG: Schnitt 4,3K/Clip -> 1 Mio/Woche braucht mehrere 100K-Hits, noch nie erreicht. Etappen: 300K -> 500K.
 - FRAGE an Nutzer offen: 1 eigenes Meme/Erklaerclip pro Tag als Test ok? (er hatte Memes am 12./16.12. gestoppt)
+
+## GEPRUEFT So 27.12. 19:40: S&C 7/7 Konten ok, Zernio 2/2 gesund, Buffer 3 YouTube-Kanaele verbunden, vidIQ nur main (5 Credits), Windsor Trial (nur 30 Tage Rueckblick -> jeden Mi Rohdaten nach an27/ sichern). Aufgaben: Mo 07:30, Mo-So 10:15, Mi 16:10 stehen.
+- KORREKTUR: "Fr/Sa deutlich schwaecher" stimmt nur fuer main; orig1 K2 (Fr) steht bei 13,7K. "Spoit nur orig1" ist keine Regel mehr: BFG (Beaulo) 28K und K2 (Ricci) liefen auf orig1. Bester Clip des Tages auf den Kanal, der heute noch keinen starken hat.
+- "A/B lauteste Reaktion zuerst" gestrichen: Start erklaert nichts. Neuer Test ab Mi: 1 Clip/Tag mit Moment aus der Kategorie Trick/Tech, 1 Alltag; Vergleich nach 48 h.
+- Offene Streams nach Prioritaet: Spoit 2962148717 (Krillion + Loadouts), Spoit 2963330032, Beaulo 2964220034, Ricci 2967247289.
+- Vorrat nach Punkten: A1 8, V-Typ; Y1 6 (Streamer-Wissen), Z1 8 (Teamkill = Alltag), P10 schon auf orig1 (nicht nochmal posten!). Turnier O3 O4 K7 P4 P5 P7 Q6: alle <7 -> raus.
